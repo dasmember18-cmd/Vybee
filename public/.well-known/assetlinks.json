@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "studio.ai.vybeeee.twa",
+      "sha256_cert_fingerprints": [
+        "B0:74:45:A5:DA:4C:9B:0F:29:5B:1C:46:49:02:40:84:F8:8B:A0:83:F5:27:9D:77:3D:5A:98:98:C0:4E:E5:75"
+      ]
+    }
+  }
+]

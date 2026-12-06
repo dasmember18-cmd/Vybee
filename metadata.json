@@ -1,0 +1,6 @@
+{
+  "name": "VYBE",
+  "description": "VYBE — Connect. Share. Discover. A modern glassmorphic social networking platform built as an installable PWA.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

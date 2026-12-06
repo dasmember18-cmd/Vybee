@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="vybeBg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080F1D"/>
+      <stop offset="50%" stop-color="#101C30"/>
+      <stop offset="100%" stop-color="#0B192E"/>
+    </linearGradient>
+    <linearGradient id="vybePrism" x1="110" y1="110" x2="402" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#72D5FF"/>
+      <stop offset="48%" stop-color="#00CFFF"/>
+      <stop offset="100%" stop-color="#1677FF"/>
+    </linearGradient>
+    <linearGradient id="vybeHighlight" x1="256" y1="120" x2="256" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5FAFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#72D5FF" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#vybeBg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="102" stroke="url(#vybeHighlight)" stroke-width="4" stroke-opacity="0.4"/>
+  <path d="M132 142L236 378C243.5 395 268.5 395 276 378L380 142C385.5 129.5 376.5 116 362.8 116H326.5C317.8 116 310 121.2 306.6 129.2L256 248.8L205.4 129.2C202 121.2 194.2 116 185.5 116H149.2C135.5 116 126.5 129.5 132 142Z" fill="url(#vybePrism)"/>
+  <path d="M256 248.8L306.6 129.2C310 121.2 317.8 116 326.5 116H362.8C376.5 116 385.5 129.5 380 142L276 378C268.5 395 243.5 395 236 378L256 248.8Z" fill="url(#vybeHighlight)" fill-opacity="0.34"/>
+</svg>
